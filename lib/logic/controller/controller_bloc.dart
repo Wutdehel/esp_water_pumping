@@ -8,28 +8,53 @@ part 'controller_bloc.freezed.dart';
 
 class ControllerBloc extends Bloc<ControllerEvent, ControllerState> {
   ControllerBloc() : super(ControllerState.initial()) {
-    on<_BaseChange>(_onBaseChange);
-    on<_ElbowChange>(_onElbowChange);
-    on<_GripperChange>(_onGripperChange);
-    on<_ShoulderChange>(_onShoulderChange);
+    on<_TimeManualChange>(_onTimeManualChange);
+    on<_TimeRecordChange>(_onTimeRecordChange);
+    on<_IntervalRecordChange>(_onIntervalRecordChange);
+    on<_SendTimeManual>(_onSendTimeManual);
+    on<_SendTimeRecord>(_onSendTimeRecord);
+    on<_Stop>(_onStop);
   }
 
-  final url = 'http://192.168.4.1/servo';
+  final url = 'http://192.168.4.1';
 
-  Future<void> _onBaseChange(
-      _BaseChange event, Emitter<ControllerState> emit) async {
-    if (event.plus) {
-      if (state.base < 180) {
-        emit(state.copyWith(base: state.base + 5));
-      }
-    } else {
-      if (state.base > 0) {
-        emit(state.copyWith(base: state.base - 5));
-      }
-    }
+  void _onTimeManualChange(
+      _TimeManualChange event, Emitter<ControllerState> emit) async {
+    emit(state.copyWith(timeManual: event.value));
+  }
 
+  void _onTimeRecordChange(
+      _TimeRecordChange event, Emitter<ControllerState> emit) async {
+    emit(state.copyWith(timeRecord: event.value));
+  }
+
+  void _onIntervalRecordChange(
+      _IntervalRecordChange event, Emitter<ControllerState> emit) async {
+    emit(state.copyWith(interval: event.value));
+  }
+
+  Future<void> _onSendTimeManual(
+      _SendTimeManual event, Emitter<ControllerState> emit) async {
     try {
-      final urlParse = Uri.parse('$url?base=${state.base}');
+      final urlParse = Uri.parse('$url/pumping/${state.timeManual}');
+      print(urlParse);
+      final response = await http.get(urlParse);
+
+      if (response.statusCode == 200) {
+        print('✅ Servo update success: ${response.body}');
+      } else {
+        print('❌ Failed with status: ${response.body}');
+      }
+    } catch (e) {
+      print('⚠ Error during request: $e');
+    }
+  }
+
+  Future<void> _onSendTimeRecord(
+      _SendTimeRecord event, Emitter<ControllerState> emit) async {
+    try {
+      final urlParse = Uri.parse(
+          '$url/pumping-interval?time=${state.timeRecord}&interval=${state.interval}');
       final response = await http.get(urlParse);
 
       if (response.statusCode == 200) {
@@ -42,72 +67,9 @@ class ControllerBloc extends Bloc<ControllerEvent, ControllerState> {
     }
   }
 
-  Future<void> _onGripperChange(
-      _GripperChange event, Emitter<ControllerState> emit) async {
-    if (event.plus) {
-      if (state.gripper < 50) {
-        emit(state.copyWith(gripper: state.gripper + 5));
-      }
-    } else {
-      if (state.gripper > 0) {
-        emit(state.copyWith(gripper: state.gripper - 5));
-      }
-    }
-
+  Future<void> _onStop(_Stop event, Emitter<ControllerState> emit) async {
     try {
-      final urlParse = Uri.parse('$url?gripper=${state.gripper}');
-      final response = await http.get(urlParse);
-
-      if (response.statusCode == 200) {
-        print('✅ Servo update success: ${response.body}');
-      } else {
-        print('❌ Failed with status: ${response}');
-      }
-    } catch (e) {
-      print('⚠ Error during request: $e');
-    }
-  }
-
-  Future<void> _onElbowChange(
-      _ElbowChange event, Emitter<ControllerState> emit) async {
-    if (event.plus) {
-      if (state.elbow < 180) {
-        emit(state.copyWith(elbow: state.elbow + 5));
-      }
-    } else {
-      if (state.elbow > 0) {
-        emit(state.copyWith(elbow: state.elbow - 5));
-      }
-    }
-
-    try {
-      final urlParse = Uri.parse('$url?elbow=${state.elbow}');
-      final response = await http.get(urlParse);
-
-      if (response.statusCode == 200) {
-        print('✅ Servo update success: ${response.body}');
-      } else {
-        print('❌ Failed with status: ${response}');
-      }
-    } catch (e) {
-      print('⚠ Error during request: $e');
-    }
-  }
-
-  Future<void> _onShoulderChange(
-      _ShoulderChange event, Emitter<ControllerState> emit) async {
-    if (event.plus) {
-      if (state.shoulder < 180) {
-        emit(state.copyWith(shoulder: state.shoulder + 5));
-      }
-    } else {
-      if (state.shoulder > 70) {
-        emit(state.copyWith(shoulder: state.shoulder - 5));
-      }
-    }
-
-    try {
-      final urlParse = Uri.parse('$url?shoulder=${state.shoulder}');
+      final urlParse = Uri.parse('$url/stop-pumping');
       final response = await http.get(urlParse);
 
       if (response.statusCode == 200) {

@@ -16,60 +16,67 @@ final _privateConstructorUsedError = UnsupportedError(
 
 /// @nodoc
 mixin _$ControllerEvent {
-  bool get plus => throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
-    required TResult Function(bool plus) elbowChange,
-    required TResult Function(bool plus) baseChange,
-    required TResult Function(bool plus) shoulderChange,
-    required TResult Function(bool plus) gripperChange,
+    required TResult Function(int value) timeManualChange,
+    required TResult Function(int value) timeRecordChange,
+    required TResult Function(int value) intervalRecordChange,
+    required TResult Function() sendTimeManual,
+    required TResult Function() sendTimeRecord,
+    required TResult Function() stop,
   }) =>
       throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(bool plus)? elbowChange,
-    TResult? Function(bool plus)? baseChange,
-    TResult? Function(bool plus)? shoulderChange,
-    TResult? Function(bool plus)? gripperChange,
+    TResult? Function(int value)? timeManualChange,
+    TResult? Function(int value)? timeRecordChange,
+    TResult? Function(int value)? intervalRecordChange,
+    TResult? Function()? sendTimeManual,
+    TResult? Function()? sendTimeRecord,
+    TResult? Function()? stop,
   }) =>
       throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
-    TResult Function(bool plus)? elbowChange,
-    TResult Function(bool plus)? baseChange,
-    TResult Function(bool plus)? shoulderChange,
-    TResult Function(bool plus)? gripperChange,
+    TResult Function(int value)? timeManualChange,
+    TResult Function(int value)? timeRecordChange,
+    TResult Function(int value)? intervalRecordChange,
+    TResult Function()? sendTimeManual,
+    TResult Function()? sendTimeRecord,
+    TResult Function()? stop,
     required TResult orElse(),
   }) =>
       throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
-    required TResult Function(_ElbowChange value) elbowChange,
-    required TResult Function(_BaseChange value) baseChange,
-    required TResult Function(_ShoulderChange value) shoulderChange,
-    required TResult Function(_GripperChange value) gripperChange,
+    required TResult Function(_TimeManualChange value) timeManualChange,
+    required TResult Function(_TimeRecordChange value) timeRecordChange,
+    required TResult Function(_IntervalRecordChange value) intervalRecordChange,
+    required TResult Function(_SendTimeManual value) sendTimeManual,
+    required TResult Function(_SendTimeRecord value) sendTimeRecord,
+    required TResult Function(_Stop value) stop,
   }) =>
       throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ElbowChange value)? elbowChange,
-    TResult? Function(_BaseChange value)? baseChange,
-    TResult? Function(_ShoulderChange value)? shoulderChange,
-    TResult? Function(_GripperChange value)? gripperChange,
+    TResult? Function(_TimeManualChange value)? timeManualChange,
+    TResult? Function(_TimeRecordChange value)? timeRecordChange,
+    TResult? Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult? Function(_SendTimeManual value)? sendTimeManual,
+    TResult? Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult? Function(_Stop value)? stop,
   }) =>
       throw _privateConstructorUsedError;
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ElbowChange value)? elbowChange,
-    TResult Function(_BaseChange value)? baseChange,
-    TResult Function(_ShoulderChange value)? shoulderChange,
-    TResult Function(_GripperChange value)? gripperChange,
+    TResult Function(_TimeManualChange value)? timeManualChange,
+    TResult Function(_TimeRecordChange value)? timeRecordChange,
+    TResult Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult Function(_SendTimeManual value)? sendTimeManual,
+    TResult Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult Function(_Stop value)? stop,
     required TResult orElse(),
   }) =>
-      throw _privateConstructorUsedError;
-
-  @JsonKey(ignore: true)
-  $ControllerEventCopyWith<ControllerEvent> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -78,8 +85,6 @@ abstract class $ControllerEventCopyWith<$Res> {
   factory $ControllerEventCopyWith(
           ControllerEvent value, $Res Function(ControllerEvent) then) =
       _$ControllerEventCopyWithImpl<$Res, ControllerEvent>;
-  @useResult
-  $Res call({bool plus});
 }
 
 /// @nodoc
@@ -91,416 +96,109 @@ class _$ControllerEventCopyWithImpl<$Res, $Val extends ControllerEvent>
   final $Val _value;
   // ignore: unused_field
   final $Res Function($Val) _then;
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? plus = null,
-  }) {
-    return _then(_value.copyWith(
-      plus: null == plus
-          ? _value.plus
-          : plus // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ) as $Val);
-  }
 }
 
 /// @nodoc
-abstract class _$$ElbowChangeImplCopyWith<$Res>
-    implements $ControllerEventCopyWith<$Res> {
-  factory _$$ElbowChangeImplCopyWith(
-          _$ElbowChangeImpl value, $Res Function(_$ElbowChangeImpl) then) =
-      __$$ElbowChangeImplCopyWithImpl<$Res>;
-  @override
+abstract class _$$TimeManualChangeImplCopyWith<$Res> {
+  factory _$$TimeManualChangeImplCopyWith(_$TimeManualChangeImpl value,
+          $Res Function(_$TimeManualChangeImpl) then) =
+      __$$TimeManualChangeImplCopyWithImpl<$Res>;
   @useResult
-  $Res call({bool plus});
+  $Res call({int value});
 }
 
 /// @nodoc
-class __$$ElbowChangeImplCopyWithImpl<$Res>
-    extends _$ControllerEventCopyWithImpl<$Res, _$ElbowChangeImpl>
-    implements _$$ElbowChangeImplCopyWith<$Res> {
-  __$$ElbowChangeImplCopyWithImpl(
-      _$ElbowChangeImpl _value, $Res Function(_$ElbowChangeImpl) _then)
+class __$$TimeManualChangeImplCopyWithImpl<$Res>
+    extends _$ControllerEventCopyWithImpl<$Res, _$TimeManualChangeImpl>
+    implements _$$TimeManualChangeImplCopyWith<$Res> {
+  __$$TimeManualChangeImplCopyWithImpl(_$TimeManualChangeImpl _value,
+      $Res Function(_$TimeManualChangeImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? plus = null,
+    Object? value = null,
   }) {
-    return _then(_$ElbowChangeImpl(
-      null == plus
-          ? _value.plus
-          : plus // ignore: cast_nullable_to_non_nullable
-              as bool,
+    return _then(_$TimeManualChangeImpl(
+      null == value
+          ? _value.value
+          : value // ignore: cast_nullable_to_non_nullable
+              as int,
     ));
   }
 }
 
 /// @nodoc
 
-class _$ElbowChangeImpl implements _ElbowChange {
-  const _$ElbowChangeImpl(this.plus);
+class _$TimeManualChangeImpl implements _TimeManualChange {
+  const _$TimeManualChangeImpl(this.value);
 
   @override
-  final bool plus;
+  final int value;
 
   @override
   String toString() {
-    return 'ControllerEvent.elbowChange(plus: $plus)';
+    return 'ControllerEvent.timeManualChange(value: $value)';
   }
 
   @override
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$ElbowChangeImpl &&
-            (identical(other.plus, plus) || other.plus == plus));
+            other is _$TimeManualChangeImpl &&
+            (identical(other.value, value) || other.value == value));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, plus);
+  int get hashCode => Object.hash(runtimeType, value);
 
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$ElbowChangeImplCopyWith<_$ElbowChangeImpl> get copyWith =>
-      __$$ElbowChangeImplCopyWithImpl<_$ElbowChangeImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(bool plus) elbowChange,
-    required TResult Function(bool plus) baseChange,
-    required TResult Function(bool plus) shoulderChange,
-    required TResult Function(bool plus) gripperChange,
-  }) {
-    return elbowChange(plus);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(bool plus)? elbowChange,
-    TResult? Function(bool plus)? baseChange,
-    TResult? Function(bool plus)? shoulderChange,
-    TResult? Function(bool plus)? gripperChange,
-  }) {
-    return elbowChange?.call(plus);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(bool plus)? elbowChange,
-    TResult Function(bool plus)? baseChange,
-    TResult Function(bool plus)? shoulderChange,
-    TResult Function(bool plus)? gripperChange,
-    required TResult orElse(),
-  }) {
-    if (elbowChange != null) {
-      return elbowChange(plus);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ElbowChange value) elbowChange,
-    required TResult Function(_BaseChange value) baseChange,
-    required TResult Function(_ShoulderChange value) shoulderChange,
-    required TResult Function(_GripperChange value) gripperChange,
-  }) {
-    return elbowChange(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ElbowChange value)? elbowChange,
-    TResult? Function(_BaseChange value)? baseChange,
-    TResult? Function(_ShoulderChange value)? shoulderChange,
-    TResult? Function(_GripperChange value)? gripperChange,
-  }) {
-    return elbowChange?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ElbowChange value)? elbowChange,
-    TResult Function(_BaseChange value)? baseChange,
-    TResult Function(_ShoulderChange value)? shoulderChange,
-    TResult Function(_GripperChange value)? gripperChange,
-    required TResult orElse(),
-  }) {
-    if (elbowChange != null) {
-      return elbowChange(this);
-    }
-    return orElse();
-  }
-}
-
-abstract class _ElbowChange implements ControllerEvent {
-  const factory _ElbowChange(final bool plus) = _$ElbowChangeImpl;
-
-  @override
-  bool get plus;
-  @override
-  @JsonKey(ignore: true)
-  _$$ElbowChangeImplCopyWith<_$ElbowChangeImpl> get copyWith =>
-      throw _privateConstructorUsedError;
-}
-
-/// @nodoc
-abstract class _$$BaseChangeImplCopyWith<$Res>
-    implements $ControllerEventCopyWith<$Res> {
-  factory _$$BaseChangeImplCopyWith(
-          _$BaseChangeImpl value, $Res Function(_$BaseChangeImpl) then) =
-      __$$BaseChangeImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({bool plus});
-}
-
-/// @nodoc
-class __$$BaseChangeImplCopyWithImpl<$Res>
-    extends _$ControllerEventCopyWithImpl<$Res, _$BaseChangeImpl>
-    implements _$$BaseChangeImplCopyWith<$Res> {
-  __$$BaseChangeImplCopyWithImpl(
-      _$BaseChangeImpl _value, $Res Function(_$BaseChangeImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? plus = null,
-  }) {
-    return _then(_$BaseChangeImpl(
-      null == plus
-          ? _value.plus
-          : plus // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
-  }
-}
-
-/// @nodoc
-
-class _$BaseChangeImpl implements _BaseChange {
-  const _$BaseChangeImpl(this.plus);
-
-  @override
-  final bool plus;
-
-  @override
-  String toString() {
-    return 'ControllerEvent.baseChange(plus: $plus)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$BaseChangeImpl &&
-            (identical(other.plus, plus) || other.plus == plus));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, plus);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$BaseChangeImplCopyWith<_$BaseChangeImpl> get copyWith =>
-      __$$BaseChangeImplCopyWithImpl<_$BaseChangeImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(bool plus) elbowChange,
-    required TResult Function(bool plus) baseChange,
-    required TResult Function(bool plus) shoulderChange,
-    required TResult Function(bool plus) gripperChange,
-  }) {
-    return baseChange(plus);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(bool plus)? elbowChange,
-    TResult? Function(bool plus)? baseChange,
-    TResult? Function(bool plus)? shoulderChange,
-    TResult? Function(bool plus)? gripperChange,
-  }) {
-    return baseChange?.call(plus);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(bool plus)? elbowChange,
-    TResult Function(bool plus)? baseChange,
-    TResult Function(bool plus)? shoulderChange,
-    TResult Function(bool plus)? gripperChange,
-    required TResult orElse(),
-  }) {
-    if (baseChange != null) {
-      return baseChange(plus);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ElbowChange value) elbowChange,
-    required TResult Function(_BaseChange value) baseChange,
-    required TResult Function(_ShoulderChange value) shoulderChange,
-    required TResult Function(_GripperChange value) gripperChange,
-  }) {
-    return baseChange(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ElbowChange value)? elbowChange,
-    TResult? Function(_BaseChange value)? baseChange,
-    TResult? Function(_ShoulderChange value)? shoulderChange,
-    TResult? Function(_GripperChange value)? gripperChange,
-  }) {
-    return baseChange?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ElbowChange value)? elbowChange,
-    TResult Function(_BaseChange value)? baseChange,
-    TResult Function(_ShoulderChange value)? shoulderChange,
-    TResult Function(_GripperChange value)? gripperChange,
-    required TResult orElse(),
-  }) {
-    if (baseChange != null) {
-      return baseChange(this);
-    }
-    return orElse();
-  }
-}
-
-abstract class _BaseChange implements ControllerEvent {
-  const factory _BaseChange(final bool plus) = _$BaseChangeImpl;
-
-  @override
-  bool get plus;
-  @override
-  @JsonKey(ignore: true)
-  _$$BaseChangeImplCopyWith<_$BaseChangeImpl> get copyWith =>
-      throw _privateConstructorUsedError;
-}
-
-/// @nodoc
-abstract class _$$ShoulderChangeImplCopyWith<$Res>
-    implements $ControllerEventCopyWith<$Res> {
-  factory _$$ShoulderChangeImplCopyWith(_$ShoulderChangeImpl value,
-          $Res Function(_$ShoulderChangeImpl) then) =
-      __$$ShoulderChangeImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({bool plus});
-}
-
-/// @nodoc
-class __$$ShoulderChangeImplCopyWithImpl<$Res>
-    extends _$ControllerEventCopyWithImpl<$Res, _$ShoulderChangeImpl>
-    implements _$$ShoulderChangeImplCopyWith<$Res> {
-  __$$ShoulderChangeImplCopyWithImpl(
-      _$ShoulderChangeImpl _value, $Res Function(_$ShoulderChangeImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? plus = null,
-  }) {
-    return _then(_$ShoulderChangeImpl(
-      null == plus
-          ? _value.plus
-          : plus // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
-  }
-}
-
-/// @nodoc
-
-class _$ShoulderChangeImpl implements _ShoulderChange {
-  const _$ShoulderChangeImpl(this.plus);
-
-  @override
-  final bool plus;
-
-  @override
-  String toString() {
-    return 'ControllerEvent.shoulderChange(plus: $plus)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ShoulderChangeImpl &&
-            (identical(other.plus, plus) || other.plus == plus));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, plus);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ShoulderChangeImplCopyWith<_$ShoulderChangeImpl> get copyWith =>
-      __$$ShoulderChangeImplCopyWithImpl<_$ShoulderChangeImpl>(
+  _$$TimeManualChangeImplCopyWith<_$TimeManualChangeImpl> get copyWith =>
+      __$$TimeManualChangeImplCopyWithImpl<_$TimeManualChangeImpl>(
           this, _$identity);
 
   @override
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
-    required TResult Function(bool plus) elbowChange,
-    required TResult Function(bool plus) baseChange,
-    required TResult Function(bool plus) shoulderChange,
-    required TResult Function(bool plus) gripperChange,
+    required TResult Function(int value) timeManualChange,
+    required TResult Function(int value) timeRecordChange,
+    required TResult Function(int value) intervalRecordChange,
+    required TResult Function() sendTimeManual,
+    required TResult Function() sendTimeRecord,
+    required TResult Function() stop,
   }) {
-    return shoulderChange(plus);
+    return timeManualChange(value);
   }
 
   @override
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(bool plus)? elbowChange,
-    TResult? Function(bool plus)? baseChange,
-    TResult? Function(bool plus)? shoulderChange,
-    TResult? Function(bool plus)? gripperChange,
+    TResult? Function(int value)? timeManualChange,
+    TResult? Function(int value)? timeRecordChange,
+    TResult? Function(int value)? intervalRecordChange,
+    TResult? Function()? sendTimeManual,
+    TResult? Function()? sendTimeRecord,
+    TResult? Function()? stop,
   }) {
-    return shoulderChange?.call(plus);
+    return timeManualChange?.call(value);
   }
 
   @override
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
-    TResult Function(bool plus)? elbowChange,
-    TResult Function(bool plus)? baseChange,
-    TResult Function(bool plus)? shoulderChange,
-    TResult Function(bool plus)? gripperChange,
+    TResult Function(int value)? timeManualChange,
+    TResult Function(int value)? timeRecordChange,
+    TResult Function(int value)? intervalRecordChange,
+    TResult Function()? sendTimeManual,
+    TResult Function()? sendTimeRecord,
+    TResult Function()? stop,
     required TResult orElse(),
   }) {
-    if (shoulderChange != null) {
-      return shoulderChange(plus);
+    if (timeManualChange != null) {
+      return timeManualChange(value);
     }
     return orElse();
   }
@@ -508,148 +206,157 @@ class _$ShoulderChangeImpl implements _ShoulderChange {
   @override
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
-    required TResult Function(_ElbowChange value) elbowChange,
-    required TResult Function(_BaseChange value) baseChange,
-    required TResult Function(_ShoulderChange value) shoulderChange,
-    required TResult Function(_GripperChange value) gripperChange,
+    required TResult Function(_TimeManualChange value) timeManualChange,
+    required TResult Function(_TimeRecordChange value) timeRecordChange,
+    required TResult Function(_IntervalRecordChange value) intervalRecordChange,
+    required TResult Function(_SendTimeManual value) sendTimeManual,
+    required TResult Function(_SendTimeRecord value) sendTimeRecord,
+    required TResult Function(_Stop value) stop,
   }) {
-    return shoulderChange(this);
+    return timeManualChange(this);
   }
 
   @override
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ElbowChange value)? elbowChange,
-    TResult? Function(_BaseChange value)? baseChange,
-    TResult? Function(_ShoulderChange value)? shoulderChange,
-    TResult? Function(_GripperChange value)? gripperChange,
+    TResult? Function(_TimeManualChange value)? timeManualChange,
+    TResult? Function(_TimeRecordChange value)? timeRecordChange,
+    TResult? Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult? Function(_SendTimeManual value)? sendTimeManual,
+    TResult? Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult? Function(_Stop value)? stop,
   }) {
-    return shoulderChange?.call(this);
+    return timeManualChange?.call(this);
   }
 
   @override
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ElbowChange value)? elbowChange,
-    TResult Function(_BaseChange value)? baseChange,
-    TResult Function(_ShoulderChange value)? shoulderChange,
-    TResult Function(_GripperChange value)? gripperChange,
+    TResult Function(_TimeManualChange value)? timeManualChange,
+    TResult Function(_TimeRecordChange value)? timeRecordChange,
+    TResult Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult Function(_SendTimeManual value)? sendTimeManual,
+    TResult Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult Function(_Stop value)? stop,
     required TResult orElse(),
   }) {
-    if (shoulderChange != null) {
-      return shoulderChange(this);
+    if (timeManualChange != null) {
+      return timeManualChange(this);
     }
     return orElse();
   }
 }
 
-abstract class _ShoulderChange implements ControllerEvent {
-  const factory _ShoulderChange(final bool plus) = _$ShoulderChangeImpl;
+abstract class _TimeManualChange implements ControllerEvent {
+  const factory _TimeManualChange(final int value) = _$TimeManualChangeImpl;
 
-  @override
-  bool get plus;
-  @override
+  int get value;
   @JsonKey(ignore: true)
-  _$$ShoulderChangeImplCopyWith<_$ShoulderChangeImpl> get copyWith =>
+  _$$TimeManualChangeImplCopyWith<_$TimeManualChangeImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$GripperChangeImplCopyWith<$Res>
-    implements $ControllerEventCopyWith<$Res> {
-  factory _$$GripperChangeImplCopyWith(
-          _$GripperChangeImpl value, $Res Function(_$GripperChangeImpl) then) =
-      __$$GripperChangeImplCopyWithImpl<$Res>;
-  @override
+abstract class _$$TimeRecordChangeImplCopyWith<$Res> {
+  factory _$$TimeRecordChangeImplCopyWith(_$TimeRecordChangeImpl value,
+          $Res Function(_$TimeRecordChangeImpl) then) =
+      __$$TimeRecordChangeImplCopyWithImpl<$Res>;
   @useResult
-  $Res call({bool plus});
+  $Res call({int value});
 }
 
 /// @nodoc
-class __$$GripperChangeImplCopyWithImpl<$Res>
-    extends _$ControllerEventCopyWithImpl<$Res, _$GripperChangeImpl>
-    implements _$$GripperChangeImplCopyWith<$Res> {
-  __$$GripperChangeImplCopyWithImpl(
-      _$GripperChangeImpl _value, $Res Function(_$GripperChangeImpl) _then)
+class __$$TimeRecordChangeImplCopyWithImpl<$Res>
+    extends _$ControllerEventCopyWithImpl<$Res, _$TimeRecordChangeImpl>
+    implements _$$TimeRecordChangeImplCopyWith<$Res> {
+  __$$TimeRecordChangeImplCopyWithImpl(_$TimeRecordChangeImpl _value,
+      $Res Function(_$TimeRecordChangeImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? plus = null,
+    Object? value = null,
   }) {
-    return _then(_$GripperChangeImpl(
-      null == plus
-          ? _value.plus
-          : plus // ignore: cast_nullable_to_non_nullable
-              as bool,
+    return _then(_$TimeRecordChangeImpl(
+      null == value
+          ? _value.value
+          : value // ignore: cast_nullable_to_non_nullable
+              as int,
     ));
   }
 }
 
 /// @nodoc
 
-class _$GripperChangeImpl implements _GripperChange {
-  const _$GripperChangeImpl(this.plus);
+class _$TimeRecordChangeImpl implements _TimeRecordChange {
+  const _$TimeRecordChangeImpl(this.value);
 
   @override
-  final bool plus;
+  final int value;
 
   @override
   String toString() {
-    return 'ControllerEvent.gripperChange(plus: $plus)';
+    return 'ControllerEvent.timeRecordChange(value: $value)';
   }
 
   @override
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$GripperChangeImpl &&
-            (identical(other.plus, plus) || other.plus == plus));
+            other is _$TimeRecordChangeImpl &&
+            (identical(other.value, value) || other.value == value));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, plus);
+  int get hashCode => Object.hash(runtimeType, value);
 
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$GripperChangeImplCopyWith<_$GripperChangeImpl> get copyWith =>
-      __$$GripperChangeImplCopyWithImpl<_$GripperChangeImpl>(this, _$identity);
+  _$$TimeRecordChangeImplCopyWith<_$TimeRecordChangeImpl> get copyWith =>
+      __$$TimeRecordChangeImplCopyWithImpl<_$TimeRecordChangeImpl>(
+          this, _$identity);
 
   @override
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
-    required TResult Function(bool plus) elbowChange,
-    required TResult Function(bool plus) baseChange,
-    required TResult Function(bool plus) shoulderChange,
-    required TResult Function(bool plus) gripperChange,
+    required TResult Function(int value) timeManualChange,
+    required TResult Function(int value) timeRecordChange,
+    required TResult Function(int value) intervalRecordChange,
+    required TResult Function() sendTimeManual,
+    required TResult Function() sendTimeRecord,
+    required TResult Function() stop,
   }) {
-    return gripperChange(plus);
+    return timeRecordChange(value);
   }
 
   @override
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(bool plus)? elbowChange,
-    TResult? Function(bool plus)? baseChange,
-    TResult? Function(bool plus)? shoulderChange,
-    TResult? Function(bool plus)? gripperChange,
+    TResult? Function(int value)? timeManualChange,
+    TResult? Function(int value)? timeRecordChange,
+    TResult? Function(int value)? intervalRecordChange,
+    TResult? Function()? sendTimeManual,
+    TResult? Function()? sendTimeRecord,
+    TResult? Function()? stop,
   }) {
-    return gripperChange?.call(plus);
+    return timeRecordChange?.call(value);
   }
 
   @override
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
-    TResult Function(bool plus)? elbowChange,
-    TResult Function(bool plus)? baseChange,
-    TResult Function(bool plus)? shoulderChange,
-    TResult Function(bool plus)? gripperChange,
+    TResult Function(int value)? timeManualChange,
+    TResult Function(int value)? timeRecordChange,
+    TResult Function(int value)? intervalRecordChange,
+    TResult Function()? sendTimeManual,
+    TResult Function()? sendTimeRecord,
+    TResult Function()? stop,
     required TResult orElse(),
   }) {
-    if (gripperChange != null) {
-      return gripperChange(plus);
+    if (timeRecordChange != null) {
+      return timeRecordChange(value);
     }
     return orElse();
   }
@@ -657,58 +364,598 @@ class _$GripperChangeImpl implements _GripperChange {
   @override
   @optionalTypeArgs
   TResult map<TResult extends Object?>({
-    required TResult Function(_ElbowChange value) elbowChange,
-    required TResult Function(_BaseChange value) baseChange,
-    required TResult Function(_ShoulderChange value) shoulderChange,
-    required TResult Function(_GripperChange value) gripperChange,
+    required TResult Function(_TimeManualChange value) timeManualChange,
+    required TResult Function(_TimeRecordChange value) timeRecordChange,
+    required TResult Function(_IntervalRecordChange value) intervalRecordChange,
+    required TResult Function(_SendTimeManual value) sendTimeManual,
+    required TResult Function(_SendTimeRecord value) sendTimeRecord,
+    required TResult Function(_Stop value) stop,
   }) {
-    return gripperChange(this);
+    return timeRecordChange(this);
   }
 
   @override
   @optionalTypeArgs
   TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ElbowChange value)? elbowChange,
-    TResult? Function(_BaseChange value)? baseChange,
-    TResult? Function(_ShoulderChange value)? shoulderChange,
-    TResult? Function(_GripperChange value)? gripperChange,
+    TResult? Function(_TimeManualChange value)? timeManualChange,
+    TResult? Function(_TimeRecordChange value)? timeRecordChange,
+    TResult? Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult? Function(_SendTimeManual value)? sendTimeManual,
+    TResult? Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult? Function(_Stop value)? stop,
   }) {
-    return gripperChange?.call(this);
+    return timeRecordChange?.call(this);
   }
 
   @override
   @optionalTypeArgs
   TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ElbowChange value)? elbowChange,
-    TResult Function(_BaseChange value)? baseChange,
-    TResult Function(_ShoulderChange value)? shoulderChange,
-    TResult Function(_GripperChange value)? gripperChange,
+    TResult Function(_TimeManualChange value)? timeManualChange,
+    TResult Function(_TimeRecordChange value)? timeRecordChange,
+    TResult Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult Function(_SendTimeManual value)? sendTimeManual,
+    TResult Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult Function(_Stop value)? stop,
     required TResult orElse(),
   }) {
-    if (gripperChange != null) {
-      return gripperChange(this);
+    if (timeRecordChange != null) {
+      return timeRecordChange(this);
     }
     return orElse();
   }
 }
 
-abstract class _GripperChange implements ControllerEvent {
-  const factory _GripperChange(final bool plus) = _$GripperChangeImpl;
+abstract class _TimeRecordChange implements ControllerEvent {
+  const factory _TimeRecordChange(final int value) = _$TimeRecordChangeImpl;
 
-  @override
-  bool get plus;
-  @override
+  int get value;
   @JsonKey(ignore: true)
-  _$$GripperChangeImplCopyWith<_$GripperChangeImpl> get copyWith =>
+  _$$TimeRecordChangeImplCopyWith<_$TimeRecordChangeImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
+abstract class _$$IntervalRecordChangeImplCopyWith<$Res> {
+  factory _$$IntervalRecordChangeImplCopyWith(_$IntervalRecordChangeImpl value,
+          $Res Function(_$IntervalRecordChangeImpl) then) =
+      __$$IntervalRecordChangeImplCopyWithImpl<$Res>;
+  @useResult
+  $Res call({int value});
+}
+
+/// @nodoc
+class __$$IntervalRecordChangeImplCopyWithImpl<$Res>
+    extends _$ControllerEventCopyWithImpl<$Res, _$IntervalRecordChangeImpl>
+    implements _$$IntervalRecordChangeImplCopyWith<$Res> {
+  __$$IntervalRecordChangeImplCopyWithImpl(_$IntervalRecordChangeImpl _value,
+      $Res Function(_$IntervalRecordChangeImpl) _then)
+      : super(_value, _then);
+
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? value = null,
+  }) {
+    return _then(_$IntervalRecordChangeImpl(
+      null == value
+          ? _value.value
+          : value // ignore: cast_nullable_to_non_nullable
+              as int,
+    ));
+  }
+}
+
+/// @nodoc
+
+class _$IntervalRecordChangeImpl implements _IntervalRecordChange {
+  const _$IntervalRecordChangeImpl(this.value);
+
+  @override
+  final int value;
+
+  @override
+  String toString() {
+    return 'ControllerEvent.intervalRecordChange(value: $value)';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _$IntervalRecordChangeImpl &&
+            (identical(other.value, value) || other.value == value));
+  }
+
+  @override
+  int get hashCode => Object.hash(runtimeType, value);
+
+  @JsonKey(ignore: true)
+  @override
+  @pragma('vm:prefer-inline')
+  _$$IntervalRecordChangeImplCopyWith<_$IntervalRecordChangeImpl>
+      get copyWith =>
+          __$$IntervalRecordChangeImplCopyWithImpl<_$IntervalRecordChangeImpl>(
+              this, _$identity);
+
+  @override
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function(int value) timeManualChange,
+    required TResult Function(int value) timeRecordChange,
+    required TResult Function(int value) intervalRecordChange,
+    required TResult Function() sendTimeManual,
+    required TResult Function() sendTimeRecord,
+    required TResult Function() stop,
+  }) {
+    return intervalRecordChange(value);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function(int value)? timeManualChange,
+    TResult? Function(int value)? timeRecordChange,
+    TResult? Function(int value)? intervalRecordChange,
+    TResult? Function()? sendTimeManual,
+    TResult? Function()? sendTimeRecord,
+    TResult? Function()? stop,
+  }) {
+    return intervalRecordChange?.call(value);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function(int value)? timeManualChange,
+    TResult Function(int value)? timeRecordChange,
+    TResult Function(int value)? intervalRecordChange,
+    TResult Function()? sendTimeManual,
+    TResult Function()? sendTimeRecord,
+    TResult Function()? stop,
+    required TResult orElse(),
+  }) {
+    if (intervalRecordChange != null) {
+      return intervalRecordChange(value);
+    }
+    return orElse();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(_TimeManualChange value) timeManualChange,
+    required TResult Function(_TimeRecordChange value) timeRecordChange,
+    required TResult Function(_IntervalRecordChange value) intervalRecordChange,
+    required TResult Function(_SendTimeManual value) sendTimeManual,
+    required TResult Function(_SendTimeRecord value) sendTimeRecord,
+    required TResult Function(_Stop value) stop,
+  }) {
+    return intervalRecordChange(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(_TimeManualChange value)? timeManualChange,
+    TResult? Function(_TimeRecordChange value)? timeRecordChange,
+    TResult? Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult? Function(_SendTimeManual value)? sendTimeManual,
+    TResult? Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult? Function(_Stop value)? stop,
+  }) {
+    return intervalRecordChange?.call(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(_TimeManualChange value)? timeManualChange,
+    TResult Function(_TimeRecordChange value)? timeRecordChange,
+    TResult Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult Function(_SendTimeManual value)? sendTimeManual,
+    TResult Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult Function(_Stop value)? stop,
+    required TResult orElse(),
+  }) {
+    if (intervalRecordChange != null) {
+      return intervalRecordChange(this);
+    }
+    return orElse();
+  }
+}
+
+abstract class _IntervalRecordChange implements ControllerEvent {
+  const factory _IntervalRecordChange(final int value) =
+      _$IntervalRecordChangeImpl;
+
+  int get value;
+  @JsonKey(ignore: true)
+  _$$IntervalRecordChangeImplCopyWith<_$IntervalRecordChangeImpl>
+      get copyWith => throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract class _$$SendTimeManualImplCopyWith<$Res> {
+  factory _$$SendTimeManualImplCopyWith(_$SendTimeManualImpl value,
+          $Res Function(_$SendTimeManualImpl) then) =
+      __$$SendTimeManualImplCopyWithImpl<$Res>;
+}
+
+/// @nodoc
+class __$$SendTimeManualImplCopyWithImpl<$Res>
+    extends _$ControllerEventCopyWithImpl<$Res, _$SendTimeManualImpl>
+    implements _$$SendTimeManualImplCopyWith<$Res> {
+  __$$SendTimeManualImplCopyWithImpl(
+      _$SendTimeManualImpl _value, $Res Function(_$SendTimeManualImpl) _then)
+      : super(_value, _then);
+}
+
+/// @nodoc
+
+class _$SendTimeManualImpl implements _SendTimeManual {
+  const _$SendTimeManualImpl();
+
+  @override
+  String toString() {
+    return 'ControllerEvent.sendTimeManual()';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType && other is _$SendTimeManualImpl);
+  }
+
+  @override
+  int get hashCode => runtimeType.hashCode;
+
+  @override
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function(int value) timeManualChange,
+    required TResult Function(int value) timeRecordChange,
+    required TResult Function(int value) intervalRecordChange,
+    required TResult Function() sendTimeManual,
+    required TResult Function() sendTimeRecord,
+    required TResult Function() stop,
+  }) {
+    return sendTimeManual();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function(int value)? timeManualChange,
+    TResult? Function(int value)? timeRecordChange,
+    TResult? Function(int value)? intervalRecordChange,
+    TResult? Function()? sendTimeManual,
+    TResult? Function()? sendTimeRecord,
+    TResult? Function()? stop,
+  }) {
+    return sendTimeManual?.call();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function(int value)? timeManualChange,
+    TResult Function(int value)? timeRecordChange,
+    TResult Function(int value)? intervalRecordChange,
+    TResult Function()? sendTimeManual,
+    TResult Function()? sendTimeRecord,
+    TResult Function()? stop,
+    required TResult orElse(),
+  }) {
+    if (sendTimeManual != null) {
+      return sendTimeManual();
+    }
+    return orElse();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(_TimeManualChange value) timeManualChange,
+    required TResult Function(_TimeRecordChange value) timeRecordChange,
+    required TResult Function(_IntervalRecordChange value) intervalRecordChange,
+    required TResult Function(_SendTimeManual value) sendTimeManual,
+    required TResult Function(_SendTimeRecord value) sendTimeRecord,
+    required TResult Function(_Stop value) stop,
+  }) {
+    return sendTimeManual(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(_TimeManualChange value)? timeManualChange,
+    TResult? Function(_TimeRecordChange value)? timeRecordChange,
+    TResult? Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult? Function(_SendTimeManual value)? sendTimeManual,
+    TResult? Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult? Function(_Stop value)? stop,
+  }) {
+    return sendTimeManual?.call(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(_TimeManualChange value)? timeManualChange,
+    TResult Function(_TimeRecordChange value)? timeRecordChange,
+    TResult Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult Function(_SendTimeManual value)? sendTimeManual,
+    TResult Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult Function(_Stop value)? stop,
+    required TResult orElse(),
+  }) {
+    if (sendTimeManual != null) {
+      return sendTimeManual(this);
+    }
+    return orElse();
+  }
+}
+
+abstract class _SendTimeManual implements ControllerEvent {
+  const factory _SendTimeManual() = _$SendTimeManualImpl;
+}
+
+/// @nodoc
+abstract class _$$SendTimeRecordImplCopyWith<$Res> {
+  factory _$$SendTimeRecordImplCopyWith(_$SendTimeRecordImpl value,
+          $Res Function(_$SendTimeRecordImpl) then) =
+      __$$SendTimeRecordImplCopyWithImpl<$Res>;
+}
+
+/// @nodoc
+class __$$SendTimeRecordImplCopyWithImpl<$Res>
+    extends _$ControllerEventCopyWithImpl<$Res, _$SendTimeRecordImpl>
+    implements _$$SendTimeRecordImplCopyWith<$Res> {
+  __$$SendTimeRecordImplCopyWithImpl(
+      _$SendTimeRecordImpl _value, $Res Function(_$SendTimeRecordImpl) _then)
+      : super(_value, _then);
+}
+
+/// @nodoc
+
+class _$SendTimeRecordImpl implements _SendTimeRecord {
+  const _$SendTimeRecordImpl();
+
+  @override
+  String toString() {
+    return 'ControllerEvent.sendTimeRecord()';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType && other is _$SendTimeRecordImpl);
+  }
+
+  @override
+  int get hashCode => runtimeType.hashCode;
+
+  @override
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function(int value) timeManualChange,
+    required TResult Function(int value) timeRecordChange,
+    required TResult Function(int value) intervalRecordChange,
+    required TResult Function() sendTimeManual,
+    required TResult Function() sendTimeRecord,
+    required TResult Function() stop,
+  }) {
+    return sendTimeRecord();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function(int value)? timeManualChange,
+    TResult? Function(int value)? timeRecordChange,
+    TResult? Function(int value)? intervalRecordChange,
+    TResult? Function()? sendTimeManual,
+    TResult? Function()? sendTimeRecord,
+    TResult? Function()? stop,
+  }) {
+    return sendTimeRecord?.call();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function(int value)? timeManualChange,
+    TResult Function(int value)? timeRecordChange,
+    TResult Function(int value)? intervalRecordChange,
+    TResult Function()? sendTimeManual,
+    TResult Function()? sendTimeRecord,
+    TResult Function()? stop,
+    required TResult orElse(),
+  }) {
+    if (sendTimeRecord != null) {
+      return sendTimeRecord();
+    }
+    return orElse();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(_TimeManualChange value) timeManualChange,
+    required TResult Function(_TimeRecordChange value) timeRecordChange,
+    required TResult Function(_IntervalRecordChange value) intervalRecordChange,
+    required TResult Function(_SendTimeManual value) sendTimeManual,
+    required TResult Function(_SendTimeRecord value) sendTimeRecord,
+    required TResult Function(_Stop value) stop,
+  }) {
+    return sendTimeRecord(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(_TimeManualChange value)? timeManualChange,
+    TResult? Function(_TimeRecordChange value)? timeRecordChange,
+    TResult? Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult? Function(_SendTimeManual value)? sendTimeManual,
+    TResult? Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult? Function(_Stop value)? stop,
+  }) {
+    return sendTimeRecord?.call(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(_TimeManualChange value)? timeManualChange,
+    TResult Function(_TimeRecordChange value)? timeRecordChange,
+    TResult Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult Function(_SendTimeManual value)? sendTimeManual,
+    TResult Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult Function(_Stop value)? stop,
+    required TResult orElse(),
+  }) {
+    if (sendTimeRecord != null) {
+      return sendTimeRecord(this);
+    }
+    return orElse();
+  }
+}
+
+abstract class _SendTimeRecord implements ControllerEvent {
+  const factory _SendTimeRecord() = _$SendTimeRecordImpl;
+}
+
+/// @nodoc
+abstract class _$$StopImplCopyWith<$Res> {
+  factory _$$StopImplCopyWith(
+          _$StopImpl value, $Res Function(_$StopImpl) then) =
+      __$$StopImplCopyWithImpl<$Res>;
+}
+
+/// @nodoc
+class __$$StopImplCopyWithImpl<$Res>
+    extends _$ControllerEventCopyWithImpl<$Res, _$StopImpl>
+    implements _$$StopImplCopyWith<$Res> {
+  __$$StopImplCopyWithImpl(_$StopImpl _value, $Res Function(_$StopImpl) _then)
+      : super(_value, _then);
+}
+
+/// @nodoc
+
+class _$StopImpl implements _Stop {
+  const _$StopImpl();
+
+  @override
+  String toString() {
+    return 'ControllerEvent.stop()';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType && other is _$StopImpl);
+  }
+
+  @override
+  int get hashCode => runtimeType.hashCode;
+
+  @override
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function(int value) timeManualChange,
+    required TResult Function(int value) timeRecordChange,
+    required TResult Function(int value) intervalRecordChange,
+    required TResult Function() sendTimeManual,
+    required TResult Function() sendTimeRecord,
+    required TResult Function() stop,
+  }) {
+    return stop();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function(int value)? timeManualChange,
+    TResult? Function(int value)? timeRecordChange,
+    TResult? Function(int value)? intervalRecordChange,
+    TResult? Function()? sendTimeManual,
+    TResult? Function()? sendTimeRecord,
+    TResult? Function()? stop,
+  }) {
+    return stop?.call();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function(int value)? timeManualChange,
+    TResult Function(int value)? timeRecordChange,
+    TResult Function(int value)? intervalRecordChange,
+    TResult Function()? sendTimeManual,
+    TResult Function()? sendTimeRecord,
+    TResult Function()? stop,
+    required TResult orElse(),
+  }) {
+    if (stop != null) {
+      return stop();
+    }
+    return orElse();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(_TimeManualChange value) timeManualChange,
+    required TResult Function(_TimeRecordChange value) timeRecordChange,
+    required TResult Function(_IntervalRecordChange value) intervalRecordChange,
+    required TResult Function(_SendTimeManual value) sendTimeManual,
+    required TResult Function(_SendTimeRecord value) sendTimeRecord,
+    required TResult Function(_Stop value) stop,
+  }) {
+    return stop(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(_TimeManualChange value)? timeManualChange,
+    TResult? Function(_TimeRecordChange value)? timeRecordChange,
+    TResult? Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult? Function(_SendTimeManual value)? sendTimeManual,
+    TResult? Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult? Function(_Stop value)? stop,
+  }) {
+    return stop?.call(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(_TimeManualChange value)? timeManualChange,
+    TResult Function(_TimeRecordChange value)? timeRecordChange,
+    TResult Function(_IntervalRecordChange value)? intervalRecordChange,
+    TResult Function(_SendTimeManual value)? sendTimeManual,
+    TResult Function(_SendTimeRecord value)? sendTimeRecord,
+    TResult Function(_Stop value)? stop,
+    required TResult orElse(),
+  }) {
+    if (stop != null) {
+      return stop(this);
+    }
+    return orElse();
+  }
+}
+
+abstract class _Stop implements ControllerEvent {
+  const factory _Stop() = _$StopImpl;
+}
+
+/// @nodoc
 mixin _$ControllerState {
-  int get elbow => throw _privateConstructorUsedError;
-  int get base => throw _privateConstructorUsedError;
-  int get gripper => throw _privateConstructorUsedError;
-  int get shoulder => throw _privateConstructorUsedError;
+  int get timeManual => throw _privateConstructorUsedError;
+  int get timeRecord => throw _privateConstructorUsedError;
+  int get interval => throw _privateConstructorUsedError;
 
   @JsonKey(ignore: true)
   $ControllerStateCopyWith<ControllerState> get copyWith =>
@@ -721,7 +968,7 @@ abstract class $ControllerStateCopyWith<$Res> {
           ControllerState value, $Res Function(ControllerState) then) =
       _$ControllerStateCopyWithImpl<$Res, ControllerState>;
   @useResult
-  $Res call({int elbow, int base, int gripper, int shoulder});
+  $Res call({int timeManual, int timeRecord, int interval});
 }
 
 /// @nodoc
@@ -737,27 +984,22 @@ class _$ControllerStateCopyWithImpl<$Res, $Val extends ControllerState>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? elbow = null,
-    Object? base = null,
-    Object? gripper = null,
-    Object? shoulder = null,
+    Object? timeManual = null,
+    Object? timeRecord = null,
+    Object? interval = null,
   }) {
     return _then(_value.copyWith(
-      elbow: null == elbow
-          ? _value.elbow
-          : elbow // ignore: cast_nullable_to_non_nullable
+      timeManual: null == timeManual
+          ? _value.timeManual
+          : timeManual // ignore: cast_nullable_to_non_nullable
               as int,
-      base: null == base
-          ? _value.base
-          : base // ignore: cast_nullable_to_non_nullable
+      timeRecord: null == timeRecord
+          ? _value.timeRecord
+          : timeRecord // ignore: cast_nullable_to_non_nullable
               as int,
-      gripper: null == gripper
-          ? _value.gripper
-          : gripper // ignore: cast_nullable_to_non_nullable
-              as int,
-      shoulder: null == shoulder
-          ? _value.shoulder
-          : shoulder // ignore: cast_nullable_to_non_nullable
+      interval: null == interval
+          ? _value.interval
+          : interval // ignore: cast_nullable_to_non_nullable
               as int,
     ) as $Val);
   }
@@ -771,7 +1013,7 @@ abstract class _$$ControllerStateImplCopyWith<$Res>
       __$$ControllerStateImplCopyWithImpl<$Res>;
   @override
   @useResult
-  $Res call({int elbow, int base, int gripper, int shoulder});
+  $Res call({int timeManual, int timeRecord, int interval});
 }
 
 /// @nodoc
@@ -785,27 +1027,22 @@ class __$$ControllerStateImplCopyWithImpl<$Res>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? elbow = null,
-    Object? base = null,
-    Object? gripper = null,
-    Object? shoulder = null,
+    Object? timeManual = null,
+    Object? timeRecord = null,
+    Object? interval = null,
   }) {
     return _then(_$ControllerStateImpl(
-      elbow: null == elbow
-          ? _value.elbow
-          : elbow // ignore: cast_nullable_to_non_nullable
+      timeManual: null == timeManual
+          ? _value.timeManual
+          : timeManual // ignore: cast_nullable_to_non_nullable
               as int,
-      base: null == base
-          ? _value.base
-          : base // ignore: cast_nullable_to_non_nullable
+      timeRecord: null == timeRecord
+          ? _value.timeRecord
+          : timeRecord // ignore: cast_nullable_to_non_nullable
               as int,
-      gripper: null == gripper
-          ? _value.gripper
-          : gripper // ignore: cast_nullable_to_non_nullable
-              as int,
-      shoulder: null == shoulder
-          ? _value.shoulder
-          : shoulder // ignore: cast_nullable_to_non_nullable
+      interval: null == interval
+          ? _value.interval
+          : interval // ignore: cast_nullable_to_non_nullable
               as int,
     ));
   }
@@ -815,23 +1052,20 @@ class __$$ControllerStateImplCopyWithImpl<$Res>
 
 class _$ControllerStateImpl implements _ControllerState {
   const _$ControllerStateImpl(
-      {required this.elbow,
-      required this.base,
-      required this.gripper,
-      required this.shoulder});
+      {required this.timeManual,
+      required this.timeRecord,
+      required this.interval});
 
   @override
-  final int elbow;
+  final int timeManual;
   @override
-  final int base;
+  final int timeRecord;
   @override
-  final int gripper;
-  @override
-  final int shoulder;
+  final int interval;
 
   @override
   String toString() {
-    return 'ControllerState(elbow: $elbow, base: $base, gripper: $gripper, shoulder: $shoulder)';
+    return 'ControllerState(timeManual: $timeManual, timeRecord: $timeRecord, interval: $interval)';
   }
 
   @override
@@ -839,15 +1073,17 @@ class _$ControllerStateImpl implements _ControllerState {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
             other is _$ControllerStateImpl &&
-            (identical(other.elbow, elbow) || other.elbow == elbow) &&
-            (identical(other.base, base) || other.base == base) &&
-            (identical(other.gripper, gripper) || other.gripper == gripper) &&
-            (identical(other.shoulder, shoulder) ||
-                other.shoulder == shoulder));
+            (identical(other.timeManual, timeManual) ||
+                other.timeManual == timeManual) &&
+            (identical(other.timeRecord, timeRecord) ||
+                other.timeRecord == timeRecord) &&
+            (identical(other.interval, interval) ||
+                other.interval == interval));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, elbow, base, gripper, shoulder);
+  int get hashCode =>
+      Object.hash(runtimeType, timeManual, timeRecord, interval);
 
   @JsonKey(ignore: true)
   @override
@@ -859,19 +1095,16 @@ class _$ControllerStateImpl implements _ControllerState {
 
 abstract class _ControllerState implements ControllerState {
   const factory _ControllerState(
-      {required final int elbow,
-      required final int base,
-      required final int gripper,
-      required final int shoulder}) = _$ControllerStateImpl;
+      {required final int timeManual,
+      required final int timeRecord,
+      required final int interval}) = _$ControllerStateImpl;
 
   @override
-  int get elbow;
+  int get timeManual;
   @override
-  int get base;
+  int get timeRecord;
   @override
-  int get gripper;
-  @override
-  int get shoulder;
+  int get interval;
   @override
   @JsonKey(ignore: true)
   _$$ControllerStateImplCopyWith<_$ControllerStateImpl> get copyWith =>

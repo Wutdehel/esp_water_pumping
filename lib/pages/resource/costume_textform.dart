@@ -122,8 +122,8 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
           textCapitalization: widget.textCapitalization,
           inputFormatters: widget.inputFormatters,
           style: TextStyle(
-            color: Colors.white,
-            fontSize: 24,
+            color: Color(0xff151C1A40).withOpacity(0.25),
+            fontSize: 14,
             fontFamily: 'Plus Jakarta Sans',
             fontWeight: FontWeight.w400,
             height: 1.26,
@@ -134,21 +134,24 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
             fillColor: Colors.transparent,
             hintText: widget.hintText,
             hintStyle: TextStyle(
-              color: Colors.white,
-              fontSize: 24,
+              color: Color(0xff151C1A40).withOpacity(0.25),
+              fontSize: 14,
               fontFamily: 'Plus Jakarta Sans',
               fontWeight: FontWeight.w400,
             ),
             prefixIcon: widget.prefixIcon,
             suffixIcon: widget.suffixIcon,
             border: OutlineInputBorder(
-                borderSide: BorderSide(width: 1, color: Colors.white),
+                borderSide: BorderSide(
+                    width: 1, color: Color(0xff151C1A40).withOpacity(0.25)),
                 borderRadius: BorderRadius.circular(8)),
             enabledBorder: OutlineInputBorder(
-                borderSide: BorderSide(width: 1, color: Colors.white),
+                borderSide: BorderSide(
+                    width: 1, color: Color(0xff151C1A40).withOpacity(0.25)),
                 borderRadius: BorderRadius.circular(8)),
             focusedBorder: OutlineInputBorder(
-                borderSide: BorderSide(width: 1, color: Colors.white),
+                borderSide: BorderSide(
+                    width: 1, color: Color(0xff151C1A40).withOpacity(0.25)),
                 borderRadius: BorderRadius.circular(8)),
             suffixIconConstraints:
                 widget.suffixIcon != null && widget.suffixIcon is Text

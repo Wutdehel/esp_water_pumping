@@ -2,8 +2,11 @@ part of 'controller_bloc.dart';
 
 @freezed
 class ControllerEvent with _$ControllerEvent {
-  const factory ControllerEvent.elbowChange(bool plus) = _ElbowChange;
-  const factory ControllerEvent.baseChange(bool plus) = _BaseChange;
-  const factory ControllerEvent.shoulderChange(bool plus) = _ShoulderChange;
-  const factory ControllerEvent.gripperChange(bool plus) = _GripperChange;
+  const factory ControllerEvent.timeManualChange(int value) = _TimeManualChange;
+  const factory ControllerEvent.timeRecordChange(int value) = _TimeRecordChange;
+  const factory ControllerEvent.intervalRecordChange(int value) =
+      _IntervalRecordChange;
+  const factory ControllerEvent.sendTimeManual() = _SendTimeManual;
+  const factory ControllerEvent.sendTimeRecord() = _SendTimeRecord;
+  const factory ControllerEvent.stop() = _Stop;
 }

@@ -1,10 +1,9 @@
-import 'package:esp_controller/pages/page/controller_page.dart';
-import 'package:esp_controller/pages/page/login.dart';
+// import 'package:esp_controller/pages/page/controller_page.dart';
+import 'package:esp_controller/pages/page/homepage.dart';
+import 'package:esp_controller/pages/page/manual_input.dart';
+import 'package:esp_controller/pages/page/record.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
-
-import '../../logic/controller/controller_bloc.dart';
 
 final _key = GlobalKey<NavigatorState>();
 
@@ -14,15 +13,16 @@ final GoRouter router = GoRouter(
   routes: [
     GoRoute(
       path: '/',
-      builder: (context, state) => const LoginPage(),
+      builder: (context, state) => const HomePage(),
       routes: [
         GoRoute(
-          path: 'controller',
-          builder: (context, state) => BlocProvider.value(
-            value: state.extra! as ControllerBloc,
-            child: const ControllerPage(),
-          ),
-        )
+          path: 'input',
+          builder: (context, state) => const ManualInputPage(),
+        ),
+        GoRoute(
+          path: 'record',
+          builder: (context, state) => const RecordPage(),
+        ),
       ],
     )
   ],
